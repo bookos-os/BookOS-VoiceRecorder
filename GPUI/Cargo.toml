@@ -1,0 +1,31 @@
+[package]
+name = "bookos-voicerecorder"
+version = "0.7.0"
+edition = "2024"
+license = "LicenseRef-BookOS"
+
+[features]
+pruebas-ui = []
+
+[dependencies]
+bookos-ui = { path = "../../plantilla-gpui/bookos-ui" }
+gpui = { path = "../../fonts/vendor/gpui/crates/gpui", default-features = false, features = ["font-kit", "wayland"] }
+gpui_platform = { path = "../../fonts/vendor/gpui/crates/gpui_platform", features = ["wayland"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dirs = "5"
+gst = { package = "gstreamer", version = "0.21" }
+zbus = "5"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = true
+opt-level = 3
+panic = "abort"
+
+[profile.dev]
+debug = 0
+
+[profile.dev.package."*"]
+opt-level = 3

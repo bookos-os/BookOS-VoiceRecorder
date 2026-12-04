@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Voice Recorder
+Name[es]=Grabadora de voz
+GenericName=Audio Recorder
+GenericName[es]=Grabadora de audio
+Comment=Record, play and annotate audio
+Comment[es]=Graba, reproduce y anota audio
+Exec=bookos-voicerecorder
+Icon=bookos-voicerecorder
+StartupWMClass=bookos-voicerecorder
+Categories=AudioVideo;Audio;Recorder;
+Terminal=false
